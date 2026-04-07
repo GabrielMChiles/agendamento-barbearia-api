@@ -1,0 +1,4 @@
+Uma barbearia popular do bairro ainda agenda todos os seus clientes por telefone e caderno,
+o que gera horários duplicados e clientes insatisfeitos.
+Construa uma API que permita cadastrar barbeiros, seus horários de trabalho e realizar agendamentos,
+garantindo que um barbeiro não tenha dois clientes no mesmo horário.
